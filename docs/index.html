@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Project Title</title>
+  <meta name="description" content="A brief description of your GitHub Pages site.">
+  <style>
+    :root {
+      --bg-color: #ffffff;
+      --text-color: #1f2328;
+      --muted-color: #656d76;
+      --accent-color: #0969da;
+      --border-color: #d0d7de;
+      --card-bg: #f6f8fa;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: #0d1117;
+        --text-color: #e6edf3;
+        --muted-color: #848d97;
+        --accent-color: #58a6ff;
+        --border-color: #30363d;
+        --card-bg: #161b22;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    header {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.125rem;
+      color: var(--muted-color);
+      margin-bottom: 1rem;
+    }
+
+    nav a {
+      color: var(--accent-color);
+      text-decoration: none;
+      margin-right: 1.25rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 1.25rem;
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      color: var(--muted-color);
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card a {
+      color: var(--accent-color);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding-top: 1.5rem;
+      color: var(--muted-color);
+      font-size: 0.875rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Name / Site Title</h1>
+    <p class="subtitle">A short tagline describing what this site or project is about.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>Welcome to my GitHub Pages site. Replace this paragraph with an introduction to your work, documentation, or personal portfolio.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Project One</h3>
+          <p>Brief description of what this project does and the tools used to build it.</p>
+          <a href="https://github.com" target="_blank" rel="noopener">View Repository →</a>
+        </div>
+        <div class="card">
+          <h3>Project Two</h3>
+          <p>Brief description of your second project, demo, or documentation page.</p>
+          <a href="https://github.com" target="_blank" rel="noopener">View Repository →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name. Hosted on GitHub Pages.</p>
+  </footer>
+
+</body>
+</html>
